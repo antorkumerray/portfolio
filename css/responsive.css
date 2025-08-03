@@ -1,0 +1,111 @@
+@media (max-width: 768px){
+    #header .header-top .menu {
+        flex-direction: column;
+        width: 40%;
+        height: 100vh;
+        background: #515151;
+        gap: 1.2rem;
+        position: absolute;
+        top: 0;
+        left: -500px;
+        text-align: center;
+        padding: 20px 0px;
+        transition: .4s;
+    }
+    #header .header-top .menu a {
+        margin-left: 0px;
+    }
+    .contact {
+        gap: 3.2rem;
+    }
+    .header-top i#nav-icon {
+        display: initial;
+    }
+}
+
+
+@media (max-width: 730px){
+    .hover-item {
+        bottom: -550px;
+    }
+    .about .about-warpper {
+        display: flex;
+        flex-direction: column;
+    }
+    .about-images {
+        order: 2;
+        width: 100%;
+    }
+    .about .about-warpper img {
+        height: 60vh;
+    }
+    .about .about-warpper .about-info {
+        order: 1;
+        margin-left: 0px;
+        margin-bottom: 30px;
+    }
+}
+@media (max-width: 550px){
+    footer {
+        justify-content: center;
+        text-align: center;
+    }
+    footer a.btn {
+        display: none;
+    }
+}
+
+@media (max-width: 420px){
+    .contact {
+        display: block;
+        gap: 3.2rem;
+    }
+    .about .about-warpper img {
+        height: 50vh;
+    }
+    .contact .contact-info {
+        margin-bottom: 30px;
+    }
+}
+@media (max-width: 372px){
+    .header-bottom .contact-btn {
+        margin-top: 20px;
+        display: flex;
+        gap: 1rem;
+        flex-direction: column;
+        justify-content: center;
+        align-items: normal;
+    }
+    .header-bottom .contact-btn a.btn {
+        width: 110px;
+    }
+    .header-bottom .contact-btn .watch-btn {
+        margin-left: 0px;
+    }
+}
+@media (max-width: 360px){
+    .portfolio .portfolio-warpper {
+        display: block;
+    }
+    .header-bottom p {
+        font-size: 18px;
+    }
+    .header-bottom h2 {
+        font-size: 50px;
+    }
+    .header-bottom h4 {
+        font-size: 24px;
+    }
+    .header-bottom .pp {
+        font-size: 15px;
+    }
+    .services .services-warpper .services-box {
+        width: 90%;
+        margin: 0 auto;
+    }
+}
+@media (max-width: 300px){
+    .services .services-warpper .services-box {
+        width: 80%;
+    }
+}
